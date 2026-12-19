@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 288" width="1120" height="288" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title>中文评论情感分析，测试准确率 92.58%</title>
+<rect width="1120" height="288" rx="22" fill="#102337"/>
+<g fill="#ebf5fb">
+<text x="46" y="52" font-size="17" fill="#7ae3cf" letter-spacing="3">BiLSTM   /   CHINESE NLP</text>
+<text x="43" y="122" font-size="42" font-weight="bold">电商评论情感分析</text>
+<text x="44" y="210" font-size="54" font-weight="bold" fill="#7ae3cf">92.58%</text>
+<text x="246" y="207" font-size="22">测试准确率</text>
+<text x="47" y="249" fill="#bacbdd" font-size="18">6,271 条测试评论 · 5,806 条判断正确</text>
+<rect x="506" y="34" width="568" height="220" rx="16" fill="#1b354d"/>
+<text x="537" y="72" font-size="17" fill="#bacbdd">同一模型，两个方向的情感判断</text>
+<g font-size="22">
+<text x="537" y="116">手机运行流畅电池耐用</text>
+<text x="1040" y="116" text-anchor="end" fill="#7ae3cf">正面 95.03%</text>
+<text x="537" y="196">屏幕有划痕客服也不处理</text>
+<text x="1040" y="196" text-anchor="end" fill="#ffb28f">负面 99.91%</text>
+</g></g>
+<path stroke="#41576a" stroke-width="10" d="M537 139h503M537 219h503"/>
+<path stroke="#7ae3cf" stroke-width="10" d="M537 139h478"/>
+<path stroke="#ffb28f" stroke-width="10" d="M537 219h502.55"/>
+</svg>
