@@ -1,0 +1,33 @@
+# 本地环境和编辑器
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 原始评论、数据划分和逐条预测记录
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/.gitkeep
+/results/*
+!/results/acc.png
+!/results/loss.png
+!/results/confusion_matrix.png
+!/results/metrics.png
+!/results/metrics.json
+!/results/report.txt
+!/results/history.csv
+
+# 仅保留用于发布的模型和词表
+/weights/*
+!/weights/best_model.pth
+!/weights/vocab.json
